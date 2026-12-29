@@ -1,0 +1,7 @@
+/target/
+/preview.png
+*.exe
+*.bak
+pins.txt
+preferences.txt
+
